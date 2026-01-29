@@ -1,0 +1,11 @@
+
+@import "tailwindcss";
+
+
+
+.active {
+    @apply px-2 py-3  bg-teal-500 rounded-2xl
+}
+.custome-padding {
+    @apply px-8 md:px-16 lg:px-24
+}
